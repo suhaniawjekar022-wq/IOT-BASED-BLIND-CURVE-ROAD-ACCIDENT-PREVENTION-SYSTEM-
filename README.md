@@ -1,1 +1,2 @@
 # IOT-BASED-BLIND-CURVE-ROAD-ACCIDENT-PREVENTION-SYSTEM-
+introduction : Road accidents on hilly and mountainous roads in India are often caused by sharp, blind curves that restrict visibility of oncoming vehicles. The **IoT-Based Blind Curve-Road Accident Prevention System** is a low-cost, battery-powered solution that detects approaching vehicles and provides early warnings to drivers, helping prevent collisions and improve road safety.
